@@ -1,0 +1,28 @@
+@import '@nativescript/theme/css/core.css';
+@import '@nativescript/theme/css/default.css';
+
+.mystical {
+    background: linear-gradient(to bottom right, #2c0a37, #0f0f2d);
+    color: #e0d5e4;
+}
+
+.arcane-text {
+    font-family: "Luminari", fantasy;
+    color: #c9a0dc;
+}
+
+.alchemist-button {
+    background: linear-gradient(45deg, #4a1c40, #7b287d);
+    color: #ffffff;
+    border-radius: 20;
+    padding: 12;
+    margin: 8;
+}
+
+.realm-card {
+    background-color: rgba(20, 10, 30, 0.8);
+    border-radius: 15;
+    margin: 10;
+    padding: 15;
+    elevation: 3;
+}

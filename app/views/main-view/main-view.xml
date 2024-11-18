@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo" class="mystical">
+    <ActionBar title="The Alchemist's Journey" class="arcane-text" />
+    
+    <ScrollView>
+        <StackLayout>
+            <Image src="{{ portalImage }}" stretch="aspectFill" height="300" />
+            
+            <GridLayout rows="auto, auto" columns="*, *" class="realm-card">
+                <Label text="Magical Portal" row="0" col="0" colSpan="2" class="arcane-text h2" />
+                <Button text="Capture Portal" row="1" col="0" tap="{{ capturePortal }}" class="alchemist-button" />
+                <Button text="Check Location" row="1" col="1" tap="{{ checkLocation }}" class="alchemist-button" />
+            </GridLayout>
+
+            <GridLayout rows="auto, auto" columns="*, *" class="realm-card">
+                <Label text="Mystical Codex" row="0" col="0" colSpan="2" class="arcane-text h2" />
+                <Button text="Journal" row="1" col="0" tap="{{ onOpenJournal }}" class="alchemist-button" />
+                <Button text="Tutorials" row="1" col="1" tap="{{ onOpenTutorials }}" class="alchemist-button" />
+            </GridLayout>
+
+            <GridLayout rows="auto, auto" columns="*, *" class="realm-card">
+                <Label text="Share Journey" row="0" col="0" colSpan="2" class="arcane-text h2" />
+                <Button text="Share" row="1" col="0" tap="{{ onShare }}" class="alchemist-button" />
+                <Button text="Settings" row="1" col="1" tap="{{ onOpenSettings }}" class="alchemist-button" />
+            </GridLayout>
+        </StackLayout>
+    </ScrollView>
+</Page>

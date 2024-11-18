@@ -1,0 +1,21 @@
+{
+  "name": "alchemists-transformational-journey",
+  "version": "1.0.0",
+  "description": "A mystical real-life cinematic gaming experience with quantum realms and magical transformations",
+  "main": "app/app.ts",
+  "dependencies": {
+    "@nativescript/core": "~8.6.0",
+    "@nativescript/theme": "~3.0.2",
+    "@nativescript/camera": "^5.0.9",
+    "@nativescript/geolocation": "^8.0.2",
+    "@nativescript/social-share": "^2.0.4",
+    "@nativescript/local-notifications": "^6.0.1"
+  },
+  "devDependencies": {
+    "@nativescript/android": "8.6.0",
+    "@nativescript/ios": "8.6.0",
+    "@nativescript/types": "~8.6.0",
+    "@nativescript/webpack": "~5.0.18",
+    "typescript": "~5.0.0"
+  }
+}
